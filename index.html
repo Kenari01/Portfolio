@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenari Cheng — Portfolio Développeur Fullstack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BARRE DE NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#accueil" class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-light">portfolio de</span>
+        <span class="logo-bold">Kenari</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#accueil">Accueil</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION HERO -->
+    <section id="accueil" class="hero-section purple-bg">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-badge">
+            <span class="status-dot"></span>
+            Alternance dès septembre 2027 • 1 sem. école / 3 sem. entreprise
+          </div>
+          <h1>Je suis Kenari Cheng, étudiant développeur fullstack en B1 chez CODA à Orléans</h1>
+          <p class="hero-subtitle">
+            Issu d'un parcours scientifique, j'allie rigueur analytique et passion pour le numérique. Je conçois des applications web accessibles et développe mes bases en programmation bas niveau et cybersécurité.
+          </p>
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
+            <a href="CV_Kenari_Cheng.pdf" download class="btn btn-outline">Télécharger mon CV</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrapper">
+          <div class="avatar-ring">
+            <img src="2.1.jpg" alt="Portrait de Kenari Cheng" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="avatar-fallback" style="display: none;">KC</div>
+          </div>
+          <p class="avatar-caption">Orléans, Centre-Val de Loire</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION À PROPOS & DÉMARCHE -->
+    <section id="a-propos" class="approach-section section-padding">
+      <div class="container two-cols">
+        <div>
+          <span class="section-kicker">À propos de moi</span>
+          <h2>Des sciences au développement logiciel</h2>
+          <p>
+            Actuellement en 1<sup>re</sup> année de Bachelor Développeur Fullstack chez <strong>CODA</strong> (2026–2029), je m'appuie sur un parcours initial scientifique (Baccalauréat en Sciences physiques et chimiques de laboratoire, puis L1 Sciences de la Vie et Chimie à l'Université d'Orléans).
+          </p>
+          <p>
+            Cette double culture m'apporte une méthode structurée : partir d'un besoin concret, tester différentes hypothèses et bâtir une solution propre et utile. À terme, je souhaite me spécialiser en <strong>cybersécurité</strong> ou entreprendre dans la tech.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-box">
+            <strong>Du bas niveau au Web</strong>
+            <p>Apprentissage progressif de l'algorithmique en <strong>C</strong> et de l'environnement <strong>Linux</strong> jusqu'à l'intégration web sémantique <strong>HTML/CSS</strong> et <strong>JavaScript</strong>.</p>
+          </div>
+          <div class="highlight-box">
+            <strong>Tech &amp; Impact social</strong>
+            <p>Conception d'outils inclusifs, à l'image de <em>Code Express</em>, né pour aider ma mère à réviser le code de la route.</p>
+          </div>
+          <div class="highlight-box">
+            <strong>Ouverture multilingue</strong>
+            <p>Français (C2), Khmer (B1) et Anglais (A1) — un atout pour penser des interfaces accessibles à tous.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION COMPÉTENCES & STACK -->
+    <section id="competences" class="domains-section purple-bg section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Ma stack technique &amp; compétences</h2>
+          <p class="light-muted">Langages, environnements et savoir-être mobilisés au quotidien.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Développement Web</h3>
+            <p>Création de sites multi-pages responsives, structuration sémantique, accessibilité et dynamisation côté client.</p>
+            <div class="skill-tags">
+              <span>HTML5</span>
+              <span>CSS3 (Grid / Flex)</span>
+              <span>JavaScript Vanilla</span>
+              <span>Responsive &amp; A11y</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Programmation &amp; Système</h3>
+            <p>Compréhension de la mémoire, algorithmique, scripts et manipulation en ligne de commande.</p>
+            <div class="skill-tags">
+              <span>Langage C</span>
+              <span>Python</span>
+              <span>Linux (Bash)</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Outils &amp; Méthodes</h3>
+            <p>Versionnement du code, déploiement statique, travail collaboratif et résolution structurée de problèmes.</p>
+            <div class="skill-tags">
+              <span>Git</span>
+              <span>GitHub &amp; Pages</span>
+              <span>VS Code</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Savoir-être (Soft Skills)</h3>
+            <p>Forgés par mes études scientifiques, mes projets d'équipe et mes expériences terrain.</p>
+            <div class="skill-tags">
+              <span>Esprit d'équipe</span>
+              <span>Gestion de projet</span>
+              <span>Bonne communication</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PROJETS -->
+    <section id="projets" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Projets et réalisations</h2>
+          <p>Du développement web inclusif et responsive aux programmes en ligne de commande en langage C.</p>
+        </div>
+
+        <!-- PROJET PHARE : CODE EXPRESS -->
+        <div class="featured-box two-cols">
+          <div class="mockup-card">
+            <div class="laptop-frame">
+              <div class="laptop-header">🌐 Code Express • Plateforme Multilingue</div>
+              <div class="signs-grid">
+                <span class="sign stop">STOP</span>
+                <span class="sign yield">CÉDER</span>
+                <span class="sign direction">↱</span>
+                <span class="sign walk">🚶</span>
+              </div>
+              <div class="laptop-footer">
+                <span>FR • EN • KH</span>
+                <span>Code de la route</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <span class="project-badge">Projet phare • 2026</span>
+            <h3>Code Express, un projet pour l'inclusion</h3>
+            <p>
+              J'ai développé Code Express pour aider ma mère à apprendre le code de la route. Cette plateforme multilingue facilite la révision de l'examen pour les personnes non francophones en mettant le numérique au service d'un besoin concret du quotidien.
+            </p>
+            <p>
+              Conçu en <strong>HTML, CSS et JavaScript Vanilla</strong> en utilisant l'IA comme co-développeur pour accélérer le prototypage, tout en structurant l'architecture et les contenus pédagogiques.
+            </p>
+            <div class="project-tech-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript Vanilla</span>
+              <span>Accessibilité</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary open-modal" data-project="code-express">Détails techniques</button>
+              <a href="https://github.com/Kenari01/Code-Express-Multilingue" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Code sur GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- FILTRES DES AUTRES PROJETS -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Tous les projets (5)</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="c">Langage C</button>
+        </div>
+
+        <!-- GRILLE DES PROJETS -->
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-card-top">
+              <span class="card-tag">Web • HTML5 / CSS3 Pur</span>
+              <h3>La Table du Fond (LTDF)</h3>
+              <p>
+                Site vitrine multi-pages d'une boutique de prêt-à-porter fictive à Orléans, conçu sans JavaScript ni framework : catalogue en CSS Grid, typographie fluide (<code>clamp()</code>), animations et accessibilité clavier.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <div class="project-tech-list">
+                <span>HTML5 Sémantique</span>
+                <span>CSS Grid / Flex</span>
+                <span>Responsive</span>
+              </div>
+              <div class="card-links">
+                <button class="text-link open-modal" data-project="ltdf">Détails →</button>
+                <a href="https://kenari01.github.io/LTDF-Boutique-fictive/" target="_blank" rel="noopener noreferrer" class="demo-link">Site en ligne ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="c">
+            <div class="project-card-top">
+              <span class="card-tag">Langage C • Console</span>
+              <h3>Calculatrice CLI (CODA)</h3>
+              <p>
+                Calculatrice fonctionnelle développée en ligne de commande : gestion des opérations arithmétiques, validation des saisies utilisateur et structuration modulaire du code en C.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <div class="project-tech-list">
+                <span>C</span>
+                <span>CLI</span>
+                <span>Fonctions</span>
+              </div>
+              <div class="card-links">
+                <button class="text-link open-modal" data-project="calculatrice-c">Détails →</button>
+                <a href="https://github.com/Kenari01/coda-bnv-calculatrice" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="c">
+            <div class="project-card-top">
+              <span class="card-tag">Langage C • Console</span>
+              <h3>Morpion en C (Tic-Tac-Toe)</h3>
+              <p>
+                Jeu joueur contre ordinateur développé de zéro : gestion de la grille en mémoire, alternance des tours, détection automatique des conditions de victoire et logique de décision du bot.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <div class="project-tech-list">
+                <span>C</span>
+                <span>Algorithmique</span>
+                <span>Logique bot</span>
+              </div>
+              <div class="card-links">
+                <button class="text-link open-modal" data-project="morpion-c">Détails →</button>
+                <a href="https://github.com/Kenari01/Tic-Tac-Toe" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="c">
+            <div class="project-card-top">
+              <span class="card-tag">Langage C • Console</span>
+              <h3>Jeu du nombre magique en C</h3>
+              <p>
+                Programme interactif reposant sur la génération d'un nombre aléatoire, une boucle de devinette avec indices dynamiques (« plus grand / plus petit ») et le suivi du nombre de tentatives.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <div class="project-tech-list">
+                <span>C</span>
+                <span>Boucles &amp; Conditions</span>
+                <span>Aléatoire</span>
+              </div>
+              <div class="card-links">
+                <button class="text-link open-modal" data-project="nombre-magique">Détails →</button>
+                <a href="https://github.com/Kenari01/projet-N-magique" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-card-top">
+              <span class="card-tag">Web • Front-End</span>
+              <h3>Portfolio personnel responsive</h3>
+              <p>
+                Conception de la maquette puis intégration complète en HTML, CSS et JavaScript sans framework afin de présenter mon parcours, mes compétences et mes réalisations aux recruteurs.
+              </p>
+            </div>
+            <div class="project-card-bottom">
+              <div class="project-tech-list">
+                <span>HTML5</span>
+                <span>CSS Grid / Flex</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="card-links">
+                <button class="text-link open-modal" data-project="portfolio">Détails →</button>
+                <a href="https://github.com/Kenari01" target="_blank" rel="noopener noreferrer" class="demo-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION MON PARCOURS (FORMATIONS & EXPÉRIENCES) -->
+    <section id="parcours" class="parcours-section lavender-bg section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Mon parcours</h2>
+          <p>Formations académiques et expériences professionnelles ayant forgé ma rigueur.</p>
+        </div>
+
+        <div class="timeline-columns">
+          <!-- COLONNE FORMATIONS -->
+          <div class="timeline-col">
+            <h3 class="timeline-heading">🎓 Formation</h3>
+
+            <div class="timeline-item">
+              <span class="timeline-date">Sept. 2026 – Juil. 2029</span>
+              <h4>Bachelor Développeur Fullstack (1<sup>re</sup> année)</h4>
+              <p class="timeline-place">CODA — École d'informatique, Orléans (Bac+3)</p>
+              <p>Apprentissage des fondamentaux du développement logiciel et web : C, Python, Linux, Git/GitHub, architecture logicielle et projets en équipe.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">2024 – 2026</span>
+              <h4>Licence 1 — Sciences de la Vie et Chimie</h4>
+              <p class="timeline-place">Université d'Orléans</p>
+              <p>Développement d'une démarche scientifique rigoureuse, analyse de données expérimentales et méthode de résolution de problèmes.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">Baccalauréat</span>
+              <h4>Baccalauréat Sciences Physiques et Chimiques de Laboratoire</h4>
+              <p class="timeline-place">Lycée Jacques Monod</p>
+              <p>Pratique en laboratoire, respect des protocoles et travail en binôme.</p>
+            </div>
+          </div>
+
+          <!-- COLONNE EXPÉRIENCES -->
+          <div class="timeline-col">
+            <h3 class="timeline-heading">💼 Expérience professionnelle</h3>
+
+            <div class="timeline-item">
+              <span class="timeline-date">Déc. 2025 – Mai 2026 • 6 mois</span>
+              <h4>Préparateur / Livreur drive (CDI temps partiel)</h4>
+              <p class="timeline-place">Auchan Retail — Saint-Jean-de-la-Ruelle</p>
+              <p>Préparation minutieuse des commandes dans le strict respect des délais, gestion des pics d'activité et relation client.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">Août 2025 • 1 mois</span>
+              <h4>Labelleur / Agent de réception (Intérim)</h4>
+              <p class="timeline-place">ID Logistique — Artenay</p>
+              <p>Réception, contrôle de conformité, étiquetage et tri des marchandises avec exigence de précision sur les inventaires.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">Juil. 2023 – Août 2023 • 2 mois</span>
+              <h4>Conditionneur polyvalent (CDI)</h4>
+              <p class="timeline-place">LTE - Le Tellier Emballages — Chevilly</p>
+              <p>Conditionnement selon cahier des charges, préparation et filmage de palettes pour expédition, adaptation rapide aux cadences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNIÈRE TÉLÉCHARGEMENT CV -->
+    <section class="cv-banner purple-bg">
+      <div class="container cv-content">
+        <a href="CV_Kenari_Cheng.pdf" download class="cv-download-btn" title="Télécharger mon CV en PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/>
+          </svg>
+        </a>
+        <p>
+          Je vous invite à <a href="CV_Kenari_Cheng.pdf" download class="inline-link">télécharger mon CV complet en PDF</a> pour retrouver en un coup d'œil mon profil étudiant, mes compétences techniques et mes expériences.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>Restons en contact</h2>
+          <p>Basé à Orléans, je suis disponible pour échanger sur une opportunité d'alternance dès septembre 2027.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon filled">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7l9 6 9-6"/>
+              </svg>
+            </div>
+            <h3>Email</h3>
+            <p>
+              Pour un échange professionnel, écrivez-moi à
+              <a href="mailto:kenari.cheng@icloud.com">kenari.cheng@icloud.com</a>.
+            </p>
+            <button class="copy-btn" id="copyEmailBtn">Copier l'adresse</button>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon outlined">
+              <span>in</span>
+            </div>
+            <h3>LinkedIn</h3>
+            <p>
+              Retrouvez mon profil et mon parcours détaillé sur
+              <a href="https://www.linkedin.com/in/kenari-cheng-93276b440" target="_blank" rel="noopener noreferrer">linkedin.com/in/kenari-cheng</a>.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon outlined">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.38 9.38 0 0112 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.27 10.27 0 0022 12.26C22 6.58 17.52 2 12 2z"/>
+              </svg>
+            </div>
+            <h3>GitHub</h3>
+            <p>
+              Explorez mes dépôts et mon code source sur
+              <a href="https://github.com/Kenari01" target="_blank" rel="noopener noreferrer">github.com/Kenari01</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNIÈRE APPEL À L'ACTION ALTERNANCE -->
+    <section class="cta-banner purple-bg">
+      <div class="container cta-content">
+        <div class="cta-text">
+          <h2>Je recherche une alternance pour septembre 2027</h2>
+          <p>Rythme 1 semaine en cours / 3 semaines en entreprise — Échangeons sur vos besoins techniques.</p>
+        </div>
+        <a href="mailto:kenari.cheng@icloud.com?subject=Opportunit%C3%A9%20d'alternance%20-%20Kenari%20Cheng" class="btn btn-primary">
+          ✉ Me contacter
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>portfolio de Kenari</h3>
+          <p>
+            Étudiant développeur fullstack chez CODA Orléans. Conception de projets web accessibles et exploration de la programmation système et de la cybersécurité.
+          </p>
+        </div>
+
+        <div class="footer-nav">
+          <a href="#accueil">Accueil</a>
+          <a href="#a-propos">À propos</a>
+          <a href="#competences">Compétences</a>
+          <a href="#projets">Projets</a>
+          <a href="#parcours">Parcours</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <p><a href="mailto:kenari.cheng@icloud.com">kenari.cheng@icloud.com</a></p>
+          <p>+33 7 67 60 80 64</p>
+          <p>Orléans, Centre-Val de Loire</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Kenari Cheng — En recherche d'alternance Développeur Fullstack (rentrée 2027).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALE D'APERÇU DES PROJETS -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Fermer">×</button>
+      <h3 id="modalTitle">Titre</h3>
+      <p id="modalBody">Description</p>
+      <ul class="modal-points" id="modalPoints"></ul>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-footer" id="modalFooter">
+        <a id="modalRepoLink" href="https://github.com/Kenari01" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Voir le dépôt GitHub</a>
+        <a id="modalLiveLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="display: none;">Voir le site en ligne</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
