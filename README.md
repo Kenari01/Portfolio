@@ -61,12 +61,13 @@ Ce portfolio a été pensé pour offrir aux recruteurs et aux professionnels de 
 
 ## 🚀 Visualiser le site
 
+* **En ligne (GitHub Pages)** : Rends-toi directement sur [https://kenari01.github.io/Portfolio/](https://kenari01.github.io/Portfolio/).
 * **En local** :
-  1. Clonez ou téléchargez ce dépôt :
+  1. Clone ou télécharge ce dépôt :
      ```bash
-     git clone https://github.com/Kenari01/<nom-de-ton-depot>.git
+     git clone https://github.com/Kenari01/Portfolio.git
      ```
-  2. Ouvrez simplement le fichier `index.html` dans votre navigateur web (Chrome, Firefox, Opera, Edge, Safari…).
+  2. Ouvre simplement le fichier `index.html` dans ton navigateur web (Chrome, Firefox, Opera, Edge, Safari…).
 
 ---
 
